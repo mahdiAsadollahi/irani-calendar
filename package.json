@@ -3,6 +3,7 @@
     "version": "1.0.2",
     "description": "A modern, customizable Persian (Jalali) calendar and date picker for React",
     "main": "src/index.js",
+    "style": "src/JalaliDatePicker.css",
     "scripts": {
         "build": "echo 'No build step required'",
         "test": "echo 'No tests specified'"
